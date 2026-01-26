@@ -7,8 +7,8 @@ export default function Hero() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-xl mx-auto">
-          Software Developer building clean, scalable, and user-focused web
-          products.
+          Passionate full-stack developer with a strong foundation in React, Node.js, and data analytics, focused on building scalable, user-centric dashboards.
+          Experienced in transforming data into actionable insights using modern visualization and frontend technologies. 
         </p>
 
         <div className="mt-8 flex justify-center gap-4">

@@ -1,6 +1,12 @@
 export default function Projects() {
   const projects = [
     {
+      title: "Merchant Operations Dashboard",
+      desc: "Merchant Operations Dashboard built with React, Vite, and Tailwind CSS, featuring KPI cards, risk-based analytics, theme switching, and a clean, modern UI.",
+      github: "https://github.com/tomarkiran/merchant-ops-dashboard",
+      live: "https://merchant-ops-dashboard.vercel.app",
+    },
+    {
       title: "Frontend Web Project",
       desc: "Responsive frontend website built using HTML, CSS, Bootstrap, and JavaScript with modern UI sections, smooth navigation, and reusable components.",
       github: "https://github.com/tomarkiran/Frontend-Web",
@@ -52,7 +58,7 @@ export default function Projects() {
                 GitHub
               </a>
 
-              {/* Live Button (only if exists) */}
+            
               {p.live && (
                 <a
                   href={p.live}

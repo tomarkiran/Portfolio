@@ -3,6 +3,7 @@ export default function Skills() {
     // Programming
     "C++",
     "JavaScript (ES6+)",
+    "Python",
 
     // Frontend
     "React.js (Hooks, Context API)",
@@ -30,6 +31,24 @@ export default function Skills() {
     "JIRA",
     "Figma",
     "VS Code",
+    "Power BI Service",
+    "SQL Workbench",
+    "AWS / GCP (Basic exposure)",
+
+    //Data Analytics & Visualization
+    "Python (Pandas, NumPy)",
+    "Exploratory Data Analysis (EDA)",
+    "Data Cleaning & Preprocessing",
+    "Excel (Advanced analytics)",
+    "Power BI (Dashboards, DAX basics)",
+    "Tableau",
+    "Plotly",
+    "Business Analytics",
+
+    //Machine Learning & Analytics Tools
+    "Python (Streamlit for ML dashboards)",
+    "Data pipelines (Basic exposure)",
+    "Statistical analysis (descriptive insights)",
   ];
 
   return (
